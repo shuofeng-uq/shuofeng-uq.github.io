@@ -18,7 +18,7 @@ redirect_from:
 # About Me
 
 <span class='anchor' id='about-me' style='text-align: justify;'></span>
-I am currently a Lecturer at the School of Computing Technology (SCT), RMIT University, Melbourne, Australia. I received my PhD from the University of Queensland. My research focuses on tackling real-world security & privacy issues, especially on building trustworthy AI and designing privacy-preserving systems.
+I am currently a Lecturer at the School of Computing Technologies (SCT), RMIT University, Melbourne, Australia. I received my PhD from the University of Queensland. My research focuses on tackling real-world security & privacy issues, especially on building trustworthy AI and designing privacy-preserving systems.
 
 <div style="background-color: #fdf3f3; border-left: 5px solid #e04848; border-radius: 6px; padding: 16px 20px; margin: 16px 0;">
 <strong style="color: #e04848;">I am looking for self-motivated PhD students to join my research in trustworthy and responsible AI at RMIT University through the CSC–RMIT Joint Funding Program. Other co-supervised funding schemes are also available, though these are highly competitive.</strong> If you are interested, please <a href="mailto:shuofeng.liu@rmit.edu.au">email me</a> with your CV and transcripts.
@@ -30,7 +30,7 @@ I am currently a Lecturer at the School of Computing Technology (SCT), RMIT Univ
   <li>
     <strong>AI Security and Safety</strong>
     <ul>
-      <li>Modifier-based Jailbreaking on T2I Models: ModX@Oakland'25</li>
+      <li>Modifier-based Jailbreaking on T2I Models: ModX@SP'25</li>
       <li>Client-Side Detection against Poisoning Attacks: ClieND@AsiaCCS'26</li>
       <li>Robustness Formalization for Language Model@ICFEM'23</li>
     </ul>
@@ -53,7 +53,7 @@ I am currently a Lecturer at the School of Computing Technology (SCT), RMIT Univ
 - [Jan. 2026] Our paper on RL-guided reconstruction attack against machine unlearning is accepted by ICLR'26.
 - [Dec. 2025] Our paper on client-side detection against poisoning attacks is accepted by AsiaCCS'26.
 - [Sep. 2025] I serve as a reviewer for AAAI 2025.
-- [May. 2025] I present our work on Unveiling vulnerability of text-to-image models at Oakland’25 in San Francisco.
+- [May. 2025] I present our work on Unveiling vulnerability of text-to-image models at SP’25 in San Francisco.
 - [Mar. 2025] Our paper on modifier-based jailbreaking on text-to-image models is accepted by Oakland'25.
 - [Nov. 2024] I serve as a programme committee for USENIX Security Symposium artifact evaluation (AE).
 - [Sep. 2024] I am invited to become a reviewer of IEEE TDSC, TIFS, TSC, and Neural Network.
@@ -102,7 +102,7 @@ Mengyao Ma, **Shuofeng Liu**, Viet Vo, Minghong Fang, Surya Nepal, Guangdong Bai
 <a href="" role="button" target="_blank">PDF</a> <a href="" role="button" target="_blank">BibTex</a>
 
 <a href="https://ieeexplore.ieee.org/abstract/document/11023413" style="color:#000080;">**Modifier Unlocked: Jailbreaking Text-to-Image Models Through Prompts**</a>  
-**Shuofeng Liu**, Mengyao Ma, Minhui Xue, Guangdong Bai. *Oakland 2025* <br>
+**Shuofeng Liu**, Mengyao Ma, Minhui Xue, Guangdong Bai. *IEEE SP 2025* <br>
 <a href="https://shuofeng-uq.github.io/assets/pdf/Oakland'25_ModX.pdf" role="button" target="_blank">PDF</a> <a href="" role="button" target="_blank">BibTex</a>
 
 <a href="https://www.usenix.org/conference/usenixsecurity24/presentation/liu-shuofeng" style="color:#000080;">**Being Transparent is Merely the Beginning: Enforcing Purpose Limitation with Polynomial Approximation**</a>  
