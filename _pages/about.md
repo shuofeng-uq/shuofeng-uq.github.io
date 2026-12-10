@@ -30,6 +30,7 @@ I am currently a Lecturer at the School of Computing Technologies (SCT), RMIT Un
   <li>
     <strong>AI Security and Safety</strong>
     <ul>
+      <li>Evaluation of Safety Behavior Inconsistencies on T2I Model: SafeMT@ICSE'27</li>
       <li>Modifier-based Jailbreaking on T2I Models: ModX@SP'25</li>
       <li>Client-Side Detection against Poisoning Attacks: ClieND@AsiaCCS'26</li>
       <li>Robustness Formalization for Language Model@ICFEM'23</li>
@@ -39,7 +40,7 @@ I am currently a Lecturer at the School of Computing Technologies (SCT), RMIT Un
     <strong>Privacy-Preserving ML</strong>
     <ul>
       <li>Reconstruction Attack on Machine Unlearning: ReTrace@ICLR'26</li>
-      <li>Algorithmic Purpose Limitation: AlgoSpec@USENIX Security'24; NTEs@NeurIPS'26</li>
+      <li>Purpose-Limited Data Protection: AlgoSpec@USENIX Security'24; PurLock@IEEE TIFS; NTEs@NeurIPS'26</li>
       <li>IP Vulnerabilities: MoEx@CIKM'24</li>
     </ul>
   </li>
