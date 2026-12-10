@@ -46,6 +46,8 @@ I am currently a Lecturer at the School of Computing Technologies (SCT), RMIT Un
 </ul>
 
 # News
+- [Dec. 2026] Our paper on metamorphic testing of text-to-image model safety behavior is accepted by ICSE'27.
+- [Dec. 2026] Our paper on purpose-limited neural network training is accepted by IEEE TIFS.
 - [Oct. 2026] I was invited to give a talk: "Are Promises Enough? Making Trustworthy AI Enforceable and Verifiable" at University of Melbourne.
 - [Sep. 2026] Our paper on purpose-limited data protection is accepted by NeurIPS'26 (Oral, Top 0.4%)!
 - [Sep. 2026] Our NTE work won the Best Paper Award (Runner-Up) at ECCV’26 LifeGenIP!
@@ -89,6 +91,14 @@ I am currently a Lecturer at the School of Computing Technologies (SCT), RMIT Un
 </script>
 
 # Selected Publications 
+<a href="" style="color:#000080;">**Detecting Safety Behavior Inconsistencies in Text-to-Image Generation via Metamorphic Testing**</a>  
+Mengyao Ma, **Shuofeng Liu**, Valerio Terragni, Hammond Pearce, Yulei Sui. *ICSE 2027* <br>
+<a href="" role="button" target="_blank">PDF</a> <a href="" role="button" target="_blank">BibTex</a>
+
+<a href="https://arxiv.org/abs/2510.10982" style="color:#000080;">**Enforcing Purpose Limitation for Neural Network Training**</a>  
+**Shuofeng Liu**, Mengyao Ma, Zihan Wang, Minhui Xue, Guangdong Bai. *IEEE TIFS* <br>
+<a href="https://arxiv.org/pdf/2510.10982" role="button" target="_blank">PDF</a> <a href="" role="button" target="_blank">BibTex</a>
+
 <a href="https://arxiv.org/abs/2510.10982" style="color:#000080;">**Catch-Only-One: Non-Transferable Examples for Model-Specific Authorization**</a>  
 Zihan Wang, Zhiyong Ma, Zhongkui Ma, **Shuofeng Liu**, Akide Liu, Derui Wang, Minhui Xue, Guangdong Bai. *NeurIPS 2026* <br>
 <a href="https://arxiv.org/pdf/2510.10982" role="button" target="_blank">PDF</a> <a href="" role="button" target="_blank">BibTex</a>
